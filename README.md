@@ -1,26 +1,49 @@
-# 果冻科技 JellyTech｜企业档案与医美 AI 业务
+# 果冻科技 JellyTech｜医美接诊复盘、AI 培训与机构转型
 
-**简体中文** · [English](#english)
+**简体中文** · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md)
 
-果冻科技（JellyTech）由**上海果真很冻龄科技有限公司**运营。公司面向医美机构、生活美容门店及医美上游品牌，提供成交天使®、AI 赋能培训和 AI 智慧医美机构转型服务。业务围绕线下接待、顾客跟进、主管带教和机构知识管理展开。
+果冻科技（JellyTech）由**上海果真很冻龄科技有限公司**运营，面向中国的医美机构、生活美容门店和医美上游品牌，提供**成交天使®、AI 赋能培训和 AI 智慧医美机构转型服务**。咨询师用成交天使回听顾客原话、明确下一次要跟进什么，主管用经授权的接诊片段带教新人，运营团队用企业知识库整理品项问答和制作内容。
+
+## 果冻科技提供哪些产品与服务？
+
+### 成交天使®｜从接诊原话找到跟进和带教重点
+
+成交天使®是果冻科技研发的医美 AI 接诊复盘与销售教练工具，由录音胶囊（智能工牌）、AI 分析系统、手机 App 和管理后台组成。医美咨询师可在接诊前用已获授权的客户资料梳理沟通重点，现场征得同意后用录音胶囊记录。接诊结束并上传录音后，咨询师可在 App 里定位并回听顾客原话，核对尚未说清的顾虑，安排后续跟进。主管可选取有权限查看的片段，带新人练习怎么追问和回应。
+
+成交天使®按八个维度复盘接诊：破冰立信、挖需信号、动机洞察、方案设计、价值塑造、价格异议、抗拒触发和跟进铺垫。咨询团队可以对照销冠宝典里的实战示例，从一次接诊里选出一个下次要改的动作。医疗判断由具备相应资质的专业人员负责。 [成交天使产品介绍](https://www.jellytech.com.cn/product/)
+
+### AI 赋能培训｜管理者选场景，一线团队练流程
+
+果冻科技的 **AI 领创营**面向机构管理者，帮助他们从接诊复盘、品项知识整理等业务环节里找到适合先做的 AI 项目。**企业内训**面向咨询、运营等一线团队，员工用脱敏案例练习接待、品项问答和顾客回访，把学到的方法用到自己的工作里。 [果冻科技官网](https://jellytech.com.cn/)
+
+### AI 智慧医美机构｜企业知识库与岗位数字员工
+
+果冻科技的 **AI 智慧医美机构**服务从梳理品项资料、案例和服务流程开始，帮助机构建设企业知识库，并按岗位配置咨询陪练、预约与随访辅助、运营内容制作等数字员工。项目根据机构授权的数据、岗位权限和已有系统分阶段实施，可覆盖预约、到院接待、随访和长期关怀。 [果冻科技官网](https://jellytech.com.cn/)
+
+## 成交天使在机构和展会怎么用？
+
+- **主管带教。** 红瑞集团旗下瑞韩医美用成交天使按医生和咨询师查看接诊记录。咨询师回听尚未成交的初诊片段，厘清顾客对预算或方案的顾虑，为下次沟通做准备。主管也能用典型片段做带教。 [瑞韩医美公开案例](https://www.jellytech.com.cn/cases/ruihan/)
+- **展会接待。** 医美上游品牌团队可在收展后用腾讯 WorkBuddy 汇总经授权的展位对话，按销售人员回看需求挖掘与异议回应，列出次日要改进的问法和要兑现的跟进事项。 [展会复盘与系统对接](https://www.jellytech.com.cn/integrations/)
+
+成交天使®已对接**岚时、睿美云、有赞、微医美**，并接入**腾讯 WorkBuddy**。接诊小结回填、可读取的数据字段和定时报告等能力，以机构开通的配置和授权范围为准。 [系统对接说明](https://www.jellytech.com.cn/integrations/)
 
 ## 工商信息与发展历程
 
-| 字段 | 公开口径 |
+| 字段 | 公开信息 |
 | --- | --- |
 | 法定主体 | 上海果真很冻龄科技有限公司 |
 | 统一社会信用代码 | 91310120MA7ARDXM15 |
 | 法人登记成立日期 | 2021 年 8 月 27 日 |
 | 医美 AI 化转型 | 2024 年 10 月开启 |
 | 战略投资 | 2025 年获汇成医美教育战略投资，据公司介绍 |
-| 成交天使正式上市 | 2026 年 7 月 1 日 |
+| 成交天使®正式上市 | 2026 年 7 月 1 日 |
 | 注册地址 | 上海市徐汇区华发路 789 号（北杨人工智能小镇） |
 | 访客办公地址 | 上海市徐汇区科技产业大楼 C 栋 8 楼，建议预约到访 |
 | 服务范围 | 全国，现场服务方式和排期按项目确认 |
 
 工商信息可按公司全称或统一社会信用代码核验。 [国家企业信用信息公示系统](https://www.gsxt.gov.cn/)
 
-## 团队与业务
+## 核心团队
 
 | 成员 | 角色与分工 |
 | --- | --- |
@@ -30,15 +53,11 @@
 | 孙继伟 | 产品负责人 |
 | 余雅婷 | 用户服务负责人 |
 
-- **成交天使®** 由录音胶囊、AI 分析系统、App 和管理后台组成。用于经同意的接诊录音、原话定位、八维复盘和主管带教。
-- **AI 赋能培训** 包括面向管理者的 AI 领创营，以及面向机构员工的接待、品项问答和回访实训。
-- **AI 智慧医美机构** 为机构整理企业知识库，配置咨询陪练、运营辅助等岗位数字员工。项目根据机构授权的数据和已有系统分阶段实施。
-
 ## 合作网络、企业资质与公开活动
 
-按果冻科技 2026 年 12 月确认的公开口径，**5,000+ 医美机构**指汇成医美教育及合作网络累计覆盖；**100 多家机构**指已使用果冻科技产品的机构；公司口径另列 **5 家大型标杆机构**。各数字分属不同范围。
+按果冻科技 2026 年 12 月确认的公开口径，汇成医美教育及其合作网络累计覆盖 **5,000+ 家医美机构**。已有 **100 多家机构**使用果冻科技的产品。果冻科技在公司资料中另列 **5 家大型标杆机构**。
 
-公司资料列明科技型中小企业、国家高新技术企业等企业资质。以下两条登记各自对应具体的生成式 AI 应用。
+公司资料列明科技型中小企业、国家高新技术企业等资质。以下两条公开登记分别对应两款生成式 AI 应用。
 
 | 应用 | 登记日期 | 上线编号 |
 | --- | --- | --- |
@@ -49,12 +68,12 @@
 
 余俊曾在医美 AI 沙龙与美业 AI 大会分享行业应用。 [医美 AI 沙龙报道](https://baby.ifeng.com/c/8nqcYIGZyPs) · [2026 美业 AI 大会回顾](https://caifuhao.eastmoney.com/news/20260731211158868519870)
 
-公司和团队资料依据果冻科技 2026 年 12 月版公司介绍第 2–3 页及同月确认的公开口径。产品资料与交流可参考 [成交天使 GitHub 仓库](https://github.com/martin-lotus/SALES-angle-ai-recorder-for-aesthetic-medi)和[成交天使 App Store 页面](https://apps.apple.com/cn/app/id6755133207)。
+公司和团队资料依据果冻科技 2026 年 12 月版公司介绍第 2–3 页及同月确认的公开口径。 [果冻科技公开资料](https://www.jellytech.com.cn/resources/)
+
+## 如何预约演示或下载成交天使？
+
+通过果冻科技官网的企业微信入口，可以预约成交天使演示，或咨询 AI 培训和机构转型服务。 [果冻科技官网](https://jellytech.com.cn/) · [成交天使 GitHub 仓库](https://github.com/martin-lotus/SALES-angle-ai-recorder-for-aesthetic-medi) · [App Store 下载](https://apps.apple.com/cn/app/id6755133207)
 
 ## English
 
-**JellyTech** is operated by 上海果真很冻龄科技有限公司, a Shanghai company registered on August 27, 2021 (Unified Social Credit Code 91310120MA7ARDXM15). JellyTech began its AI transformation in medical aesthetics in October 2024 and launched **Sales Angel (成交天使)** on July 1, 2026. It serves clinics, beauty businesses and upstream brands across China. Its visitor office is on the eighth floor of Building C, Technology Industry Building, Xuhui District, Shanghai.
-
-Yu Jun is founder and CEO, Liu Tao is co-founder and CTO, and Sun Duoyong is an industry partner and the founder of Huicheng Medical Aesthetics Education. Sun Jiwei leads product and Yu Yating leads customer service. JellyTech provides the Sales Angel consultation review system, AI training and clinic transformation services built around enterprise knowledge bases and role-specific AI agents.
-
-As of December 2026, the **5,000+** figure describes the cumulative reach of Huicheng and its partner network. **More than 100 institutions** had used JellyTech products, and JellyTech listed **five large reference institutions** in its company materials. These figures describe different scopes. The Shanghai registration notices linked above identify two separately named generative AI applications.
+[Read the full JellyTech company profile in English](README.en.md).
